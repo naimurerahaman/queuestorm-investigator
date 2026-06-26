@@ -1,3 +1,13 @@
+---
+title: QueueStorm Investigator
+emoji: 🛡️
+colorFrom: blue
+colorTo: indigo
+sdk: docker
+app_port: 8000
+pinned: false
+---
+
 # QueueStorm Investigator
 
 An internal **copilot API for fintech support agents** built for the bKash · SUST CSE Carnival 2026 Codex Community Hackathon (Online Preliminary). It receives one support ticket — a complaint plus a short snippet of the customer's recent transactions — and returns a single structured JSON verdict that **investigates** the complaint against the transaction evidence, classifies and routes the case, escalates risk, and drafts a **safe** customer reply.
