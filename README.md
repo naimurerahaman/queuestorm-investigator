@@ -14,6 +14,11 @@ An internal **copilot API for fintech support agents** built for the bKash · SU
 
 It is an *investigator, not a classifier*: the complaint says one thing, the transaction data may say another, and the service decides what the evidence actually supports — answering `insufficient_data` rather than guessing when the evidence is unclear.
 
+## Live endpoint
+
+Deployed (always-on, free, no GPU) on Hugging Face Spaces:
+**https://naimurerahaman-queuestorm-investigator.hf.space** — `/health` and `/analyze-ticket`.
+
 ## Endpoints
 
 | Method | Path | Behavior |
