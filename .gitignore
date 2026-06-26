@@ -1,0 +1,14 @@
+node_modules/
+npm-debug.log*
+.env
+.env.local
+*.log
+.DS_Store
+
+# Organizer-provided source documents (not part of our submission code).
+# The sample cases used by tests are copied into fixtures/ instead.
+Hackathon-FIles/
+
+# Internal planning / submission-prep notes (not part of the shipped code).
+PLAN.md
+SUBMISSION.md

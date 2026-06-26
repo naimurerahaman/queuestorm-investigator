@@ -1,0 +1,10 @@
+node_modules
+npm-debug.log
+test
+fixtures
+sample_output
+Hackathon-FIles
+*.md
+.env
+.git
+.gitignore
